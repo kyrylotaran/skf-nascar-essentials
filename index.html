@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title id="page-title">iRacing Oval Racing: The Essentials</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; background: #f5f5f5; min-height: 100vh; position: relative; overflow-x: hidden; }
+      body::before { content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(115deg, #444 0%, #444 4%, transparent 4%), linear-gradient(150deg, #1a1a1a 0%, #1a1a1a 6%, transparent 6%), linear-gradient(130deg, #ffd700 0%, #ffd700 10%, transparent 10%); pointer-events: none; z-index: -1; }
+      body::after { content: ""; position: fixed; bottom: 0; right: 0; width: 100%; height: 100%; background: linear-gradient(-25deg, #444 0%, #444 4%, transparent 4%), linear-gradient(-60deg, #1a1a1a 0%, #1a1a1a 6%, transparent 6%), linear-gradient(-40deg, #ffd700 0%, #ffd700 11%, transparent 11%); pointer-events: none; z-index: -1; }
+      .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; position: relative; z-index: 1; }
+      .header-row { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 50px; }
+      .logo { max-width: 100px; }
+      .lang-switcher { display: flex; gap: 8px; }
+      .lang-btn { padding: 8px 16px; border: 2px solid #1a1a1a; background: transparent; color: #1a1a1a; font-weight: 700; font-size: 0.9rem; cursor: pointer; transition: all 0.2s; }
+      .lang-btn:hover, .lang-btn.active { background: #1a1a1a; color: #ffd700; }
+      h1 { font-size: 2.2rem; font-weight: 700; color: #1a1a1a; line-height: 1.3; }
+      .flag-icon { width: 40px; height: 40px; margin-right: 15px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+      .flag-icon.yellow { background: #ffd700; }
+      .flag-icon.black { background: #1a1a1a; border: 2px solid #444; }
+      .flag-icon.black-furled { background: linear-gradient(135deg, #1a1a1a 0%, #1a1a1a 40%, #444 50%, #1a1a1a 60%, #1a1a1a 100%); border: 2px solid #444; }
+      .flag-icon.meatball { background: #1a1a1a; border: 2px solid #444; position: relative; }
+      .flag-icon.meatball::after { content: ""; width: 20px; height: 20px; background: #ff6b00; border-radius: 50%; position: absolute; }
+      .flag-icon.black-x { background: #1a1a1a; border: 2px solid #444; position: relative; }
+      .flag-icon.black-x::before, .flag-icon.black-x::after { content: ""; position: absolute; width: 28px; height: 4px; background: #fff; }
+      .flag-icon.black-x::before { transform: rotate(45deg); }
+      .flag-icon.black-x::after { transform: rotate(-45deg); }
+      .flag-icon.green { background: #22c55e; }
+      .procedure-section, .info-section { margin-bottom: 30px; background: rgba(255, 255, 255, 0.95); border-radius: 4px; overflow: hidden; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); }
+      .procedure-header, .info-header { background: #1a1a1a; padding: 15px 20px; display: flex; align-items: center; }
+      .procedure-header h2, .info-header h2 { color: #ffd700; font-size: 1.3rem; font-weight: 700; }
+      .info-header .icon { font-size: 1.5rem; margin-right: 15px; }
+      .procedure-content, .info-content { padding: 25px 30px; }
+      .procedure-item { margin-bottom: 25px; padding-bottom: 25px; border-bottom: 1px solid #eee; }
+      .procedure-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+      .procedure-item h3, .info-content h3 { font-size: 1.1rem; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; }
+      .procedure-item p, .info-content p { color: #333; line-height: 1.6; margin: 8px 0; }
+      .rules-list { list-style: none; margin: 15px 0; }
+      .rules-list li { color: #333; line-height: 1.8; padding: 5px 0; }
+      .danger-highlight { background: #fee2e2; padding: 15px; border-radius: 4px; margin: 15px 0; border-left: 4px solid #ef4444; }
+      .success-highlight { background: #dcfce7; padding: 15px; border-radius: 4px; margin: 15px 0; border-left: 4px solid #22c55e; }
+      .info-box { background: #f0f9ff; padding: 15px; border-radius: 4px; margin: 15px 0; border-left: 4px solid #3b82f6; }
+      .comparison-table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95rem; }
+      .comparison-table th, .comparison-table td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+      .comparison-table th { background: #1a1a1a; color: #ffd700; font-weight: 700; }
+      .comparison-table tr:nth-child(even) { background: #f9f9f9; }
+      .example-box { background: #f8f9fa; padding: 20px; border-radius: 4px; margin: 20px 0; border: 1px solid #e5e7eb; }
+      .example-box h4 { color: #1a1a1a; margin-bottom: 15px; }
+      .summary-box { background: #fef3c7; padding: 20px; border-radius: 4px; margin: 20px 0; border: 2px solid #f59e0b; }
+      .summary-box h4 { color: #92400e; margin-bottom: 10px; }
+      .quick-ref { background: linear-gradient(135deg, #1a1a1a 0%, #333 100%); color: #fff; padding: 25px; border-radius: 8px; margin-bottom: 30px; }
+      .quick-ref h2 { color: #ffd700; margin-bottom: 20px; }
+      @media (max-width: 600px) {
+        h1 { font-size: 1.6rem; }
+        .header-row { flex-direction: column; gap: 20px; }
+        .lang-switcher { order: -1; align-self: flex-end; }
+        .procedure-content, .info-content { padding: 20px 15px; }
+        .comparison-table { font-size: 0.8rem; }
+        .comparison-table th, .comparison-table td { padding: 8px 4px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header-row">
+        <h1 id="main-title">iRacing Oval Racing:<br />The Essentials</h1>
+        <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 15px;">
+          <img src="logo.png" alt="Logo" class="logo" />
+          <div class="lang-switcher">
+            <button class="lang-btn active" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="ua">UA</button>
+          </div>
+        </div>
+      </div>
+      <div id="content"></div>
+    </div>
+
+    <script>
+      let data = {};
+      let lang = localStorage.getItem('lang') || 'en';
+
+      function t(key) {
+        return data[key] ? (data[key][lang] || data[key]['en'] || '') : '';
+      }
+
+      async function loadTranslations() {
+        try {
+          const response = await fetch('translations.json');
+          data = await response.json();
+          renderContent();
+          updateLangButtons();
+        } catch (error) {
+          console.error('Failed to load translations:', error);
+        }
+      }
+
+      function updateLangButtons() {
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.lang === lang);
+        });
+        document.documentElement.lang = lang === 'ua' ? 'uk' : 'en';
+      }
+
+      function switchLanguage(newLang) {
+        lang = newLang;
+        localStorage.setItem('lang', lang);
+        renderContent();
+        updateLangButtons();
+      }
+
+      function renderContent() {
+        if (!data.title) return;
+
+        document.getElementById('page-title').textContent = t('pageTitle');
+        document.getElementById('main-title').innerHTML = t('title');
+
+        const flagIcons = {
+          green: '<div class="flag-icon green" style="width:30px;height:30px;margin:0 auto"></div>',
+          yellow: '<div class="flag-icon yellow" style="width:30px;height:30px;margin:0 auto"></div>',
+          blue: '<div style="width:30px;height:30px;margin:0 auto;background:#3b82f6"></div>',
+          white: '<div style="width:30px;height:30px;margin:0 auto;background:#fff;border:2px solid #333"></div>',
+          checkered: '<div style="width:30px;height:30px;margin:0 auto;background:repeating-conic-gradient(#000 0deg 90deg,#fff 90deg 180deg)"></div>',
+          meatball: '<div class="flag-icon meatball" style="width:30px;height:30px;margin:0 auto"></div>',
+          black: '<div class="flag-icon black" style="width:30px;height:30px;margin:0 auto"></div>',
+          blackFurled: '<div class="flag-icon black-furled" style="width:30px;height:30px;margin:0 auto"></div>',
+          blackX: '<div class="flag-icon black-x" style="width:30px;height:30px;margin:0 auto"></div>'
+        };
+
+        const flags = ['green', 'yellow', 'blue', 'white', 'checkered', 'meatball', 'black', 'blackFurled', 'blackX'];
+        const flagRows = flags.map(f => `<tr><td>${flagIcons[f]}</td><td>${t('flag_'+f+'_name')}</td><td>${t('flag_'+f+'_action')}</td></tr>`).join('');
+
+        const content = `
+          <div class="info-section">
+            <div class="info-header"><h2>${t('section1_title')}</h2></div>
+            <div class="info-content">
+              <p>${t('section1_intro')}</p>
+              <table class="comparison-table">
+                <tr><th>${t('section1_header_flag')}</th><th>${t('section1_header_meaning')}</th><th>${t('section1_header_action')}</th></tr>
+                ${flagRows}
+              </table>
+            </div>
+          </div>
+
+          <div class="procedure-section" style="border:3px solid #ef4444">
+            <div class="procedure-header" style="background:#dc2626"><h2>${t('section2_title')}</h2></div>
+            <div class="procedure-content">
+              <div class="danger-highlight"><p><strong>${t('section2_warning')}</strong></p></div>
+              <div class="procedure-item">
+                <h3>${t('section2_noLeftPassing_title')}</h3>
+                <ul class="rules-list"><li>${t('section2_noLeftPassing_rule1')}</li><li>${t('section2_noLeftPassing_rule2')}</li></ul>
+              </div>
+              <div class="procedure-item"><h3>${t('section2_stalledCar_title')}</h3><p>${t('section2_stalledCar_text')}</p></div>
+              <div class="procedure-item"><h3>${t('section2_gapControl_title')}</h3><p>${t('section2_gapControl_text')}</p></div>
+              <div class="procedure-item"><h3>${t('section2_laneDiscipline_title')}</h3><p>${t('section2_laneDiscipline_text')}</p></div>
+              <div class="procedure-item"><h3>${t('section2_throttleControl_title')}</h3><p>${t('section2_throttleControl_text')}</p></div>
+              <div class="summary-box"><h4>${t('section2_simpleRule_title')}</h4><p>${t('section2_simpleRule_before')}</p><p>${t('section2_simpleRule_after')}</p></div>
+            </div>
+          </div>
+
+          <div class="info-section">
+            <div class="info-header"><span class="icon">🏁</span><h2>${t('section3_title')}</h2></div>
+            <div class="info-content">
+              <div class="procedure-item"><h3>${t('section3_speedLimit_title')}</h3><p>${t('section3_speedLimit_text')}</p></div>
+              <div class="procedure-item">
+                <h3>${t('section3_speedingPenalties_title')}</h3>
+                <ul class="rules-list"><li>${t('section3_speedingPenalties_rule1')}</li><li>${t('section3_speedingPenalties_rule2')}</li></ul>
+              </div>
+              <div class="procedure-item">
+                <h3>${t('section3_entrySequence_title')}</h3><p>${t('section3_entrySequence_text')}</p>
+                <div class="danger-highlight"><p><strong>${t('section3_entrySequence_warning')}</strong></p></div>
+              </div>
+              <div class="procedure-item"><h3>${t('section3_closedPits_title')}</h3><p>${t('section3_closedPits_text')}</p></div>
+              <div class="procedure-item"><h3>${t('section3_safeMerging_title')}</h3><p>${t('section3_safeMerging_text')}</p></div>
+            </div>
+          </div>
+
+          <div class="info-section">
+            <div class="info-header"><span class="icon">🔄</span><h2>${t('section4_title')}</h2></div>
+            <div class="info-content">
+              <p style="margin-bottom:20px"><strong>${t('section4_intro')}</strong></p>
+              <div class="example-box">
+                <h4>${t('section4_luckyDog_title')}</h4>
+                <p>${t('section4_luckyDog_description')}</p>
+                <div class="success-highlight" style="margin-top:15px">
+                  <p><strong>${t('section4_luckyDog_actionTitle')}</strong></p>
+                  <p>${t('section4_luckyDog_action1')}</p><p>${t('section4_luckyDog_action2')}</p><p>${t('section4_luckyDog_action3')}</p><p>${t('section4_luckyDog_action4')}</p><p>${t('section4_luckyDog_action5')}</p>
+                </div>
+                <div class="danger-highlight"><p>${t('section4_luckyDog_restriction')}</p></div>
+              </div>
+              <div class="example-box">
+                <h4>${t('section4_waveAround_title')}</h4>
+                <p>${t('section4_waveAround_description')}</p>
+                <div class="success-highlight" style="margin-top:15px">
+                  <p><strong>${t('section4_waveAround_actionTitle')}</strong></p>
+                  <p>${t('section4_waveAround_action1')}</p><p>${t('section4_waveAround_action2')}</p><p>${t('section4_waveAround_action3')}</p><p>${t('section4_waveAround_action4')}</p>
+                </div>
+              </div>
+              <h3>${t('section4_comparisonTitle')}</h3>
+              <table class="comparison-table">
+                <tr><th>${t('section4_comparison_header1')}</th><th>${t('section4_comparison_header2')}</th><th>${t('section4_comparison_header3')}</th></tr>
+                <tr><td>${t('section4_comparison_row1_col1')}</td><td>${t('section4_comparison_row1_col2')}</td><td>${t('section4_comparison_row1_col3')}</td></tr>
+                <tr><td>${t('section4_comparison_row2_col1')}</td><td>${t('section4_comparison_row2_col2')}</td><td>${t('section4_comparison_row2_col3')}</td></tr>
+                <tr><td>${t('section4_comparison_row3_col1')}</td><td>${t('section4_comparison_row3_col2')}</td><td>${t('section4_comparison_row3_col3')}</td></tr>
+                <tr><td>${t('section4_comparison_row4_col1')}</td><td>${t('section4_comparison_row4_col2')}</td><td>${t('section4_comparison_row4_col3')}</td></tr>
+                <tr><td>${t('section4_comparison_row5_col1')}</td><td>${t('section4_comparison_row5_col2')}</td><td>${t('section4_comparison_row5_col3')}</td></tr>
+              </table>
+            </div>
+          </div>
+
+          <div class="info-section">
+            <div class="info-header"><span class="icon">🏁</span><h2>${t('section5_title')}</h2></div>
+            <div class="info-content">
+              <p><strong>${t('section5_intro')}</strong></p>
+              <div class="procedure-item"><h3>${t('section5_whenItHappens_title')}</h3><p>${t('section5_whenItHappens_text')}</p></div>
+              <div class="procedure-item"><h3>${t('section5_keyRules_title')}</h3><ul class="rules-list"><li>${t('section5_keyRules_rule1')}</li></ul></div>
+              <div class="info-box"><p>${t('section5_note')}</p></div>
+            </div>
+          </div>
+
+          <div class="info-section">
+            <div class="info-header"><span class="icon">📋</span><h2>${t('section6_etiquette_title')}</h2></div>
+            <div class="info-content">
+              <div class="procedure-item"><h3>${t('section6_etiquette_spotter_title')}</h3><p>${t('section6_etiquette_spotter_text')}</p></div>
+              <div class="procedure-item"><h3>${t('section6_etiquette_holdLine_title')}</h3><p>${t('section6_etiquette_holdLine_text')}</p></div>
+              <div class="procedure-item"><h3>${t('section6_etiquette_checkUp_title')}</h3><p>${t('section6_etiquette_checkUp_text')}</p></div>
+              <div class="procedure-item"><h3>${t('section6_etiquette_mergingSafely_title')}</h3><p>${t('section6_etiquette_mergingSafely_text')}</p></div>
+              <div class="procedure-item"><h3>${t('section6_etiquette_respectLeaders_title')}</h3><p>${t('section6_etiquette_respectLeaders_text')}</p></div>
+              <div class="procedure-item"><h3>${t('section6_etiquette_drafting_title')}</h3><p>${t('section6_etiquette_drafting_text')}</p></div>
+              <div class="procedure-item"><h3>${t('section6_etiquette_memory_title')}</h3><p>${t('section6_etiquette_memory_text')}</p></div>
+            </div>
+          </div>
+
+          <div class="quick-ref" style="background:linear-gradient(135deg,#16a34a 0%,#15803d 100%)">
+            <h2>${t('proTip_title')}</h2>
+            <div style="max-width:700px"><p style="font-size:1.1rem;line-height:1.7">${t('proTip_text')}</p></div>
+          </div>
+        `;
+
+        document.getElementById('content').innerHTML = content;
+      }
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.addEventListener('click', () => switchLanguage(btn.dataset.lang));
+      });
+
+      loadTranslations();
+    </script>
+  </body>
+</html>

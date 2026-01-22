@@ -1,0 +1,395 @@
+{
+  "title": {
+    "en": "iRacing NASCAR:<br>The Essentials",
+    "ua": "iRacing NASCAR:<br>Основи"
+  },
+  "pageTitle": {
+    "en": "iRacing NASCAR: The Essentials",
+    "ua": "iRacing NASCAR: Основи"
+  },
+
+  "section1_title": {
+    "en": "1. Key Flags & Their Meanings",
+    "ua": "1. Прапори та їх значення"
+  },
+  "section1_intro": {
+    "en": "Flags in NASCAR control the flow of the entire field and dictate specific procedures.",
+    "ua": "Прапори в NASCAR контролюють рух всього пелотону та визначають конкретні процедури."
+  },
+  "section1_header_flag": { "en": "Flag", "ua": "Прапор" },
+  "section1_header_meaning": { "en": "Meaning", "ua": "Значення" },
+  "section1_header_action": { "en": "iRacing Action", "ua": "Дія в iRacing" },
+
+  "flag_green_name": { "en": "Race start", "ua": "Race start" },
+  "flag_green_action": {
+    "en": "The leader controls the restart. You cannot pass to the left before the S/F line.",
+    "ua": "Лідер контролює старт. Випередження зліва до лінії S/F заборонено."
+  },
+  "flag_yellow_name": {
+    "en": "Full Course Caution",
+    "ua": "Full Course Caution"
+  },
+  "flag_yellow_action": {
+    "en": "Field order is fixed. Slow down immediately and follow Race Control directions to line up behind the Pace Car.",
+    "ua": "Позиції зафіксовано. Негайно скиньте швидкість та слідуйте вказівкам Race Control для шикування за пейс-каром."
+  },
+  "flag_blue_name": { "en": "Faster car behind", "ua": "Faster car behind" },
+  "flag_blue_action": {
+    "en": "Informational only. You may fight for position, but must remain safe and predictable.",
+    "ua": "Інформаційний прапор. Можете боротися за позицію, але рухатися безпечно тапередбачувано."
+  },
+  "flag_white_name": { "en": "One lap to go", "ua": "One lap to go" },
+  "flag_white_action": {
+    "en": "Final lap. No yellow under white; if a wreck occurs, race back to checkered.",
+    "ua": "Останнє коло дистанції. Жовтий під білим не виводиться; у разі інциденту — фініш у бойових умовах."
+  },
+  "flag_checkered_name": { "en": "Race finished", "ua": "Race finished" },
+  "flag_checkered_action": {
+    "en": "Session is over; slow down safely and return to the pits.",
+    "ua": "Заїзд завершено; скиньте темп та поверніться до боксів."
+  },
+  "flag_meatball_name": { "en": "Critical Damage", "ua": "Critical Damage" },
+  "flag_meatball_action": {
+    "en": "You must pit for mandatory repairs within 3 laps or face disqualification.",
+    "ua": "Обов'язковий піт-стоп для ремонту протягом 3 кіл, інакше — DQ."
+  },
+  "flag_black_name": { "en": "Penalty", "ua": "Penalty" },
+  "flag_black_action": {
+    "en": "Drive through the pit lane or return to your pit stall to serve a penalty.",
+    "ua": "Проїзд через піт-лейн (drive-through) або зупинка на своєму піт-боксі для відбуття покарання."
+  },
+  "flag_blackFurled_name": {
+    "en": "Direction Warning",
+    "ua": "Direction Warning"
+  },
+  "flag_blackFurled_action": {
+    "en": "Issued for driving in the wrong direction; further violations lead to DQ.",
+    "ua": "Попередження за їзду в протилежному напрямку; повторне порушення — DQ."
+  },
+  "flag_blackX_name": { "en": "Disqualification", "ua": "Disqualification" },
+  "flag_blackX_action": {
+    "en": "Full disqualification from the session. Issued for ignoring black flag or repeated violations.",
+    "ua": "Повна дискваліфікація з сесії. Видається за ігнорування чорного прапора або повторні порушення."
+  },
+
+  "section2_title": {
+    "en": "2. The Restart Procedure (The Most Chaotic Moment)",
+    "ua": "2. Процедура рестарту (найнебезпечніший момент)"
+  },
+  "section2_warning": {
+    "en": "The run to the Start/Finish (S/F) line is regulated by simulator to prevent unfair advantages.",
+    "ua": "Розгін до лінії Start/Finish (S/F) регламентований симулятором для запобігання нечесній перевазі."
+  },
+  "section2_noLeftPassing_title": {
+    "en": "No Left-Side Passing",
+    "ua": "Заборона випередження зліва"
+  },
+  "section2_noLeftPassing_rule1": {
+    "en": "Overtaking to the left is <strong>categorically forbidden</strong> before the S/F line.",
+    "ua": "Випередження зліва <strong>категорично заборонене</strong> до лінії S/F."
+  },
+  "section2_noLeftPassing_rule2": {
+    "en": "You may only overtake on the right side.",
+    "ua": "Дозволено випереджати тільки справа."
+  },
+  "section2_stalledCar_title": {
+    "en": "The Stalled Car Rule",
+    "ua": "Правило \"заглохлого\" боліда"
+  },
+  "section2_stalledCar_text": {
+    "en": "This restriction remains in effect even if the car in front of you fails to move or stalls.",
+    "ua": "Обмеження діє навіть якщо болід попереду не стартував або заглох."
+  },
+  "section2_gapControl_title": {
+    "en": "Gap Control",
+    "ua": "Контроль інтервалу"
+  },
+  "section2_gapControl_text": {
+    "en": "It is forbidden to create an excessive gap to the car ahead or to \"lay back\" to time a run; maintain a smooth, consistent pace.",
+    "ua": "Заборонено створювати надмірний геп до боліда попереду або \"lay back\" для набору швидкості; тримайте рівний темп."
+  },
+  "section2_laneDiscipline_title": {
+    "en": "Lane Discipline",
+    "ua": "Дотримання своєї лінії"
+  },
+  "section2_laneDiscipline_text": {
+    "en": "Do not change your line or block the trajectory before crossing the S/F line.",
+    "ua": "Заборонено змінювати свою лінію або блокувати траєкторію до перетину лінії S/F."
+  },
+  "section2_throttleControl_title": {
+    "en": "Throttle Control",
+    "ua": "Контроль розгону"
+  },
+  "section2_throttleControl_text": {
+    "en": "Sharp acceleration (\"jump start\") before the leader goes is penalized.",
+    "ua": "Різкий розгін (\"jump start\") до старту лідера карається штрафом."
+  },
+  "section2_simpleRule_title": {
+    "en": "Simple Rule to Remember:",
+    "ua": "Просте правило:"
+  },
+  "section2_simpleRule_before": {
+    "en": "Before S/F: <strong>OVERTAKE RIGHT SIDE ONLY, NEVER LEFT!</strong>",
+    "ua": "До S/F: <strong>ОБГІН ТІЛЬКИ СПРАВА, НІКОЛИ ЗЛІВА!</strong>"
+  },
+  "section2_simpleRule_after": {
+    "en": "After S/F: Race is on, either side.",
+    "ua": "Після S/F: Green flag — з будь-якого боку."
+  },
+
+  "section3_title": { "en": "3. Pit Road Rules", "ua": "3. Правила Pit Road" },
+  "section3_speedLimit_title": { "en": "Speed Limit", "ua": "Speed Limit" },
+  "section3_speedLimit_text": {
+    "en": "Most oval cars have no pit limiter; monitor your speed manually via the tachometer or UI.",
+    "ua": "Більшість овальних болідів не мають піт-лімітера; контролюйте швидкість вручну за тахометром або через UI."
+  },
+  "section3_speedingPenalties_title": {
+    "en": "Speeding Penalties",
+    "ua": "Штраф за перевищення швидкості"
+  },
+  "section3_speedingPenalties_rule1": {
+    "en": "Exceeding the limit under <strong>green flag</strong> results in a <strong>Stop and Go</strong> penalty.",
+    "ua": "Перевищення під <strong>зеленим прапором</strong> — <strong>Stop and Go</strong>."
+  },
+  "section3_speedingPenalties_rule2": {
+    "en": "Speeding under <strong>yellow flag</strong> results in a <strong>Drop To End</strong> penalty.",
+    "ua": "Перевищення під <strong>жовтим прапором</strong> — <strong>Drop To End</strong>."
+  },
+  "section3_entrySequence_title": {
+    "en": "Entry Sequence",
+    "ua": "Порядок заїзду"
+  },
+  "section3_entrySequence_text": {
+    "en": "You must reach your assigned pacing position behind the Pace Car before entering the pits.",
+    "ua": "Необхідно зайняти свою позицію в пелотоні за пейс-каром перед заїздом на піт-лейн."
+  },
+  "section3_entrySequence_warning": {
+    "en": "Entering from the wrong place results in a Stop & Go penalty.",
+    "ua": "Заїзд не зі своєї позиції — Stop & Go."
+  },
+  "section3_closedPits_title": { "en": "Closed Pits", "ua": "Pit Closed" },
+  "section3_closedPits_text": {
+    "en": "Entering the pits before they are declared \"Open\" results in a penalty.",
+    "ua": "Заїзд на піт-лейн до оголошення \"Pit Open\" — Штраф."
+  },
+  "section3_safeMerging_title": {
+    "en": "Safe Merging",
+    "ua": "Безпечний вихід на трек"
+  },
+  "section3_safeMerging_text": {
+    "en": "Stay on the flat apron when exiting pits untill blue cone; do not merge into the racing line in the middle of a turn or inside traffic.",
+    "ua": "При виїзді з боксів тримайтеся апрону до синього конуса; не повертайтеся на гоночну траекторію посеред повороту або в трафік."
+  },
+
+  "section4_title": {
+    "en": "4. The \"Lucky Dog\" vs. \"Wave Around\"",
+    "ua": "4. \"Lucky Dog\" vs. \"Wave Around\""
+  },
+  "section4_intro": {
+    "en": "These mechanics allow drivers to return one lost lap during a caution.",
+    "ua": "Ці правила дозволяють коловим відіграти одне втрачене коло під час жовтого прапора."
+  },
+  "section4_luckyDog_title": {
+    "en": "Lucky Dog (Free Pass)",
+    "ua": "Lucky Dog (Free Pass)"
+  },
+  "section4_luckyDog_description": {
+    "en": "Granted to the <strong>first car one or more laps down</strong> not involved in the accident.",
+    "ua": "Надається <strong>першому коловому (на коло або більше позаду)</strong>, який не був учасником інциденту."
+  },
+  "section4_luckyDog_actionTitle": { "en": "Action:", "ua": "Процедура:" },
+  "section4_luckyDog_action1": {
+    "en": "1. Wait for instructions from Race Control",
+    "ua": "1. Дочекайтеся вказівок Race Control"
+  },
+  "section4_luckyDog_action2": {
+    "en": "2. Pass the pack on the outside",
+    "ua": "2. Обійдіть пелотон ззовні"
+  },
+  "section4_luckyDog_action3": {
+    "en": "3. Pass the Pace Car",
+    "ua": "3. Обійдіть пейс-кар"
+  },
+  "section4_luckyDog_action4": {
+    "en": "4. Complete a full lap",
+    "ua": "4. Проїдьте повне коло"
+  },
+  "section4_luckyDog_action5": {
+    "en": "5. Join the end of the line",
+    "ua": "5. Займіть позицію в хвості пелотону"
+  },
+  "section4_luckyDog_restriction": {
+    "en": "<strong>Note:</strong> You may pit, but you will lose your Lucky Dog (free pass) if you do.",
+    "ua": "<strong>Примітка:</strong> Ви можете заїхати в бокси, але втратите свій Lucky Dog (free pass)."
+  },
+  "section4_waveAround_title": { "en": "Wave Around", "ua": "Wave Around" },
+  "section4_waveAround_description": {
+    "en": "Used if you are <strong>between the Pace Car and the leader</strong> one lap before the restart.",
+    "ua": "Застосовується, якщо ви опинилися <strong>між пейс-каром і лідером</strong> за коло до рестарту."
+  },
+  "section4_waveAround_actionTitle": { "en": "Action:", "ua": "Процедура:" },
+  "section4_waveAround_action1": {
+    "en": "1. Wait for Race Control permission",
+    "ua": "1. Дочекайтеся дозволу Race Control"
+  },
+  "section4_waveAround_action2": {
+    "en": "2. Pass the Pace Car",
+    "ua": "2. Обійдіть пейс-кар"
+  },
+  "section4_waveAround_action3": {
+    "en": "3. Complete a full lap",
+    "ua": "3. Проїдьте повне коло"
+  },
+  "section4_waveAround_action4": {
+    "en": "4. Join the tail of the pack",
+    "ua": "4. Займіть позицію в хвості пелотону"
+  },
+  "section4_comparisonTitle": {
+    "en": "Lucky Dog vs Wave Around — Comparison:",
+    "ua": "Lucky Dog vs Wave Around — Порівняння:"
+  },
+  "section4_comparison_header1": { "en": "Parameter", "ua": "Параметр" },
+  "section4_comparison_header2": { "en": "Lucky Dog", "ua": "Lucky Dog" },
+  "section4_comparison_header3": { "en": "Wave Around", "ua": "Wave Around" },
+  "section4_comparison_row1_col1": {
+    "en": "Returns a lap",
+    "ua": "Відіграє коло"
+  },
+  "section4_comparison_row1_col2": { "en": "Yes", "ua": "Так" },
+  "section4_comparison_row1_col3": { "en": "Yes", "ua": "Так" },
+  "section4_comparison_row2_col1": {
+    "en": "Pitting allowed",
+    "ua": "Заїзд у бокси"
+  },
+  "section4_comparison_row2_col2": { "en": "Forbidden", "ua": "Заборонено" },
+  "section4_comparison_row2_col3": { "en": "Forbidden", "ua": "Заборонено" },
+  "section4_comparison_row3_col1": {
+    "en": "Who receives it",
+    "ua": "Хто отримує"
+  },
+  "section4_comparison_row3_col2": {
+    "en": "Only 1 car (first lapped car)",
+    "ua": "Тільки 1 машина (перший коловий)"
+  },
+  "section4_comparison_row3_col3": {
+    "en": "All lapped cars between Pace Car and leader",
+    "ua": "Всі колові між пейс-каром і лідером"
+  },
+  "section4_comparison_row4_col1": { "en": "Condition", "ua": "Умова" },
+  "section4_comparison_row4_col2": {
+    "en": "Automatic from Race Control",
+    "ua": "Автоматично від Race Control"
+  },
+  "section4_comparison_row4_col3": {
+    "en": "Follow Race Control instructions",
+    "ua": "Слідуйте вказівкам Race Control"
+  },
+  "section4_comparison_row5_col1": {
+    "en": "Position after",
+    "ua": "Позиція після"
+  },
+  "section4_comparison_row5_col2": {
+    "en": "End of the pack",
+    "ua": "В кінці пелотону"
+  },
+  "section4_comparison_row5_col3": {
+    "en": "End of the pack",
+    "ua": "В кінці пелотону"
+  },
+
+  "section6_etiquette_title": {
+    "en": "6. Oval Etiquette & \"The Unwritten Rules\"",
+    "ua": "6. Етикет овалів та \"Unwritten Rules\""
+  },
+  "section6_etiquette_spotter_title": {
+    "en": "Spotter is God",
+    "ua": "Спотер всьому голова"
+  },
+  "section6_etiquette_spotter_text": {
+    "en": "You must use a spotter to manage blind spots. Under Safety Car (SC), strictly follow both spotter and Race Control instructions regarding which car to follow.",
+    "ua": "Обов'язково використовуйте споттера для контролю сліпих зон. Під Safety Car суворо дотримуйтесь вказівок споттера та Race Control щодо того, за ким тримати позицію."
+  },
+  "section6_etiquette_holdLine_title": {
+    "en": "Hold Your Line",
+    "ua": "Тримайте свій ряд"
+  },
+  "section6_etiquette_holdLine_text": {
+    "en": "If you are on the \"bottom,\" stay there. \"Washing up\" into an outside car is a primary cause of wrecks.",
+    "ua": "Якщо ви на нижньому ряду — тримайте його. \"Washing up\" (вивалювання) назовні — головна причина завалів."
+  },
+  "section6_etiquette_checkUp_title": {
+    "en": "\"Check Up\" Chain Reactions",
+    "ua": "Ланцюгова реакція та \"Check Up\""
+  },
+  "section6_etiquette_checkUp_text": {
+    "en": "Look two or three cars ahead. If you see brake lights or smoke, slow down smoothly to give drivers behind time to react.",
+    "ua": "Дивіться на 2-3 боліди вперед. Якщо бачите стоп-сигнали або дим — сповільнюйтесь плавно, щоб дати час пілотам позаду зреагувати."
+  },
+  "section6_etiquette_mergingSafely_title": {
+    "en": "Merging Safely",
+    "ua": "Безпечне повернення"
+  },
+  "section6_etiquette_mergingSafely_text": {
+    "en": "When entering the track or coming up to speed, stay on the flat apron until the backstretch. Merging at low speed into Turn 1 is extremely dangerous.",
+    "ua": "При виході на трек або наборі швидкості тримайтеся апрону до backstretch. Злиття на низькій швидкості в Turn 1 — вкрай небезпечно."
+  },
+  "section6_etiquette_respectLeaders_title": {
+    "en": "Respect the Leaders (Lapped Car Etiquette)",
+    "ua": "Поважайте лідерів (етикет колових)"
+  },
+  "section6_etiquette_respectLeaders_text": {
+    "en": "If you are a lap down, move to the high side (outside) or down side(apron) to let faster cars pass. Racing the second-place car when you are in 30th is considered bad form.",
+    "ua": "Якщо ви на коло позаду, переміщуйтесь на верхній ряд (назовні) або спускайтесь вниз(апрон), щоб пропустити колових. Боротьба з другим місцем, коли ви на 30-му — це поганий тон"
+  },
+  "section6_etiquette_drafting_title": {
+    "en": "Drafting & \"Don't Push the Pusher\"",
+    "ua": "Драфтинг та \"Не штовхай того, хто штовхає\""
+  },
+  "section6_etiquette_drafting_text": {
+    "en": "At superspeedways (Daytona/Talladega), everyone is in a \"train.\" If Car A is pushing Car B, you (Car C) should not hit Car A's bumper aggressively — it creates a chain reaction that can wreck the whole line.",
+    "ua": "На суперспідвеях (Daytona/Talladega) всі їдуть \"потягом\". Якщо болід A штовхає болід B, ви (болід C) не повинні агресивно бити в бампер боліда A — це створить ланцюгову реакцію, яка розвалить ваш ряд."
+  },
+  "section6_etiquette_memory_title": {
+    "en": "Reputation",
+    "ua": "Репутація"
+  },
+  "section6_etiquette_memory_text": {
+    "en": "Your reputation matters — even in a single race. Drive clean, give room, and you'll find allies who draft with you and race you fair. Drive dirty early in the race, and no one will help you later when you need a push or a lane. Make friends on the grid, not enemies.",
+    "ua": "Ваша репутація має значення — навіть протягом однієї гонки. Їздіть чисто, давайте простір — і знайдете союзників для драфту та чесної боротьби. Їздіть брудно на початку гонки — і ніхто не допоможе пізніше, коли вам знадобиться поштовх або місце в ряді. Знаходьте друзів на треку, а не ворогів."
+  },
+
+  "section5_title": {
+    "en": "5. GWC (Green-White-Checkered)",
+    "ua": "5. GWC (Green-White-Checkered)"
+  },
+  "section5_intro": {
+    "en": "Overtime procedure when a caution comes out near the end of the race.",
+    "ua": "Процедура овертайму, коли оголошується режим жовтого прапора наприкінці дистанції."
+  },
+  "section5_whenItHappens_title": {
+    "en": "When It Happens",
+    "ua": "Коли застосовується"
+  },
+  "section5_whenItHappens_text": {
+    "en": "If a yellow flag is thrown with 1-2 laps remaining, the race doesn't end under caution. Instead, a GWC restart is called. The race extends beyond its scheduled distance — extra laps are added to complete the overtime finish.",
+    "ua": "Якщо жовтий прапор оголошується за 1-2 кола до фінішу, гонка не закінчується під ним. Натомість оголошується GWC рестарт. Дистанція подовжується — додаються додаткові кола для завершення гонки."
+  },
+  "section5_keyRules_title": { "en": "Key Rules", "ua": "Ключові правила" },
+  "section5_keyRules_rule1": {
+    "en": "If another caution occurs during GWC, another attempt may be made (up to 3 attempts in iRacing)",
+    "ua": "Якщо під час GWC оголошується ще один жовтий, можлива ще одна спроба (до 3 спроб в iRacing)"
+  },
+  "section5_note": {
+    "en": "<strong>Note:</strong> GWC rules are managed by the race organizer. Some leagues may disable GWC entirely or use a different number of overtimes. Always check the event rules before racing.",
+    "ua": "<strong>Примітка:</strong> Правила GWC визначаються організатором. Деякі ліги можуть вимкнути GWC або змінити кількість овертаймів. Завжди перевіряйте регламент перед стартом."
+  },
+
+  "proTip_title": {
+    "en": "Tip for New Racers",
+    "ua": "Порада для новачків"
+  },
+  "proTip_text": {
+    "en": "\"In your first few races, focus on <strong>finishing rather than winning</strong>. NASCAR is a game of attrition. If you can avoid 'The Big One' (multi-car wrecks), you will likely finish in the Top 10 just by staying on the track and maintaining a smooth pace.\"",
+    "ua": "\"У перших заїздах зосередьтеся на тому, щоб <strong>фінішувати, а не перемагати</strong>. Овали — це гра на виснаження. Якщо вдасться уникнути \"The Big One\" (масового завалу), ви, ймовірно, фінішуєте в топі, просто залишаючись на треку та тримаючи стабільний темп.\""
+  }
+}
