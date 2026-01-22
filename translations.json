@@ -92,13 +92,17 @@
     "en": "You may only overtake on the right side.",
     "ua": "Дозволено випереджати тільки справа."
   },
-  "section2_stalledCar_title": {
-    "en": "The Stalled Car Rule",
-    "ua": "Правило \"заглохлого\" боліда"
-  },
-  "section2_stalledCar_text": {
+  "section2_noLeftPassing_rule3": {
     "en": "This restriction remains in effect even if the car in front of you fails to move or stalls.",
     "ua": "Обмеження діє навіть якщо болід попереду не стартував або заглох."
+  },
+  "section2_startZone_title": {
+    "en": "Start Zone",
+    "ua": "Зона старту"
+  },
+  "section2_startZone_text": {
+    "en": "The leader must start the race within the designated Start Zone. Starting before or after this zone results in a penalty.",
+    "ua": "Лідер повинен стартувати в межах визначеної зони старту. Старт до або після цієї зони карається штрафом."
   },
   "section2_gapControl_title": {
     "en": "Gap Control",
@@ -106,7 +110,7 @@
   },
   "section2_gapControl_text": {
     "en": "It is forbidden to create an excessive gap to the car ahead or to \"lay back\" to time a run; maintain a smooth, consistent pace.",
-    "ua": "Заборонено створювати надмірний геп до боліда попереду або \"lay back\" для набору швидкості; тримайте рівний темп."
+    "ua": "Заборонено створювати надмірний інтервал до боліда попереду або \"lay back\" для набору швидкості; тримайте рівний темп."
   },
   "section2_laneDiscipline_title": {
     "en": "Lane Discipline",
