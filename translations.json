@@ -310,8 +310,8 @@
     "ua": "Спотер всьому голова"
   },
   "section6_etiquette_spotter_text": {
-    "en": "You must use a spotter to manage blind spots. Under Safety Car (SC), strictly follow both spotter and Race Control instructions regarding which car to follow.",
-    "ua": "Обов'язково використовуйте споттера для контролю сліпих зон. Під Safety Car суворо дотримуйтесь вказівок споттера та Race Control щодо того, за ким тримати позицію."
+    "en": "You must use a spotter to manage blind spots. Under Safety Car (SC), strictly follow both spotter and Race Control instructions regarding which car to follow, overtake, or yield to.",
+    "ua": "Обов'язково використовуйте споттера для контролю сліпих зон. Під Safety Car суворо дотримуйтесь вказівок споттера та Race Control щодо того, за ким їхати, кого обігнати або пропустити."
   },
   "section6_etiquette_holdLine_title": {
     "en": "Hold Your Line",
@@ -334,15 +334,15 @@
     "ua": "Безпечне повернення"
   },
   "section6_etiquette_mergingSafely_text": {
-    "en": "When entering the track or coming up to speed, stay on the flat apron until the backstretch. Merging at low speed into Turn 1 is extremely dangerous.",
-    "ua": "При виході на трек або наборі швидкості тримайтеся апрону до backstretch. Злиття на низькій швидкості в Turn 1 — вкрай небезпечно."
+    "en": "When entering the track or coming up to speed, stay on the flat apron until the straightaway and clear of traffic.",
+    "ua": "При виїзді на трек або наборі швидкості тримайтеся апрону до прямої та відсутності трафіку."
   },
   "section6_etiquette_respectLeaders_title": {
     "en": "Respect the Leaders (Lapped Car Etiquette)",
     "ua": "Поважайте лідерів (етикет колових)"
   },
   "section6_etiquette_respectLeaders_text": {
-    "en": "If you are a lap down, move to the high side (outside) or down side(apron) to let faster cars pass. Racing the second-place car when you are in 30th is considered bad form even if it is legal.",
+    "en": "If you are a lap down, move to the high side (outside) or down side(apron) to let faster cars pass. Racing the second-place car when you are in 30th is considered bad form even if it's legal.",
     "ua": "Якщо ви на коло позаду, переміщуйтесь на верхній ряд (назовні) або спускайтесь вниз(апрон), щоб пропустити лідерів. Боротьба з другим місцем, коли ви на 30-му — це поганий тон, навіть якщо це законно."
   },
   "section6_etiquette_drafting_title": {
@@ -382,6 +382,14 @@
   "section5_keyRules_rule1": {
     "en": "If another caution occurs during GWC, another attempt may be made (up to 3 attempts in iRacing)",
     "ua": "Якщо під час GWC оголошується ще один жовтий, можлива ще одна спроба (до 3 спроб в iRacing)"
+  },
+  "section5_keyRules_rule2": {
+    "en": "If the yellow flag comes out on the first lap of the GWC (the green flag lap), the field is frozen and the attempt is reset. If it happens on the second lap (the white flag lap), the race continues until the finish.",
+    "ua": "Якщо жовтий прапор оголошується на першому колі GWC (коло зеленого прапора), порядок заморожується і спроба перезапускається. Якщо це трапляється на другому колі (коло білого прапора), гонка продовжується до фінішу."
+  },
+  "section5_warning": {
+    "en": "<strong>Warning:</strong> Because GWC extends the race length, drivers must be careful with fuel. Running out of gas during multiple overtime attempts is a common way to lose a race!",
+    "ua": "<strong>Увага:</strong> Оскільки GWC подовжує дистанцію, пілоти повинні стежити за паливом. Нестача палива під час кількох спроб овертайму — типовий спосіб програти гонку!"
   },
   "section5_note": {
     "en": "<strong>Note:</strong> GWC rules are managed by the race organizer. Some leagues may disable GWC entirely or use a different number of overtimes. Always check the event rules before racing.",
