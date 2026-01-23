@@ -36,7 +36,7 @@
   "flag_blue_name": { "en": "Faster car behind", "ua": "Faster car behind" },
   "flag_blue_action": {
     "en": "Informational only. You may fight for position, but must remain safe and predictable.",
-    "ua": "Інформаційний прапор. Можете боротися за позицію, але рухатися безпечно тапередбачувано."
+    "ua": "Інформаційний прапор. Можете боротися за позицію, але залишатися безпечним та передбачуваним."
   },
   "flag_white_name": { "en": "One lap to go", "ua": "One lap to go" },
   "flag_white_action": {
@@ -342,16 +342,16 @@
     "ua": "Поважайте лідерів (етикет колових)"
   },
   "section6_etiquette_respectLeaders_text": {
-    "en": "If you are a lap down, move to the high side (outside) or down side(apron) to let faster cars pass. Racing the second-place car when you are in 30th is considered bad form.",
-    "ua": "Якщо ви на коло позаду, переміщуйтесь на верхній ряд (назовні) або спускайтесь вниз(апрон), щоб пропустити колових. Боротьба з другим місцем, коли ви на 30-му — це поганий тон"
+    "en": "If you are a lap down, move to the high side (outside) or down side(apron) to let faster cars pass. Racing the second-place car when you are in 30th is considered bad form even if it is legal.",
+    "ua": "Якщо ви на коло позаду, переміщуйтесь на верхній ряд (назовні) або спускайтесь вниз(апрон), щоб пропустити лідерів. Боротьба з другим місцем, коли ви на 30-му — це поганий тон, навіть якщо це законно."
   },
   "section6_etiquette_drafting_title": {
     "en": "Drafting & \"Don't Push the Pusher\"",
     "ua": "Драфтинг та \"Не штовхай того, хто штовхає\""
   },
   "section6_etiquette_drafting_text": {
-    "en": "At superspeedways (Daytona/Talladega), everyone is in a \"train.\" If Car A is pushing Car B, you (Car C) should not hit Car A's bumper aggressively — it creates a chain reaction that can wreck the whole line.",
-    "ua": "На суперспідвеях (Daytona/Talladega) всі їдуть \"потягом\". Якщо болід A штовхає болід B, ви (болід C) не повинні агресивно бити в бампер боліда A — це створить ланцюгову реакцію, яка розвалить ваш ряд."
+    "en": "At superspeedways (Daytona/Talladega), everyone is in a \"train.\" If Car B is pushing Car A, you (Car C) should not hit Car B's bumper aggressively — it creates a chain reaction that can wreck the whole line.",
+    "ua": "На суперспідвеях (Daytona/Talladega) всі їдуть \"потягом\". Якщо болід B штовхає болід A, ви (болід C) не повинні агресивно бити в бампер боліда B — це створить ланцюгову реакцію, яка розвалить ваш ряд."
   },
   "section6_etiquette_memory_title": {
     "en": "Reputation",
