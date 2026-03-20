@@ -88,10 +88,6 @@
     "en": "Overtaking to the left is <strong>categorically forbidden</strong> before the S/F line.",
     "ua": "Випередження зліва <strong>категорично заборонене</strong> до лінії S/F."
   },
-  "section2_noLeftPassing_rule2": {
-    "en": "You may only overtake on the right side.",
-    "ua": "Дозволено випереджати тільки справа."
-  },
   "section2_noLeftPassing_rule3": {
     "en": "This restriction remains in effect even if the car in front of you fails to move or stalls.",
     "ua": "Обмеження діє навіть якщо болід попереду не стартував або заглох."
@@ -127,10 +123,6 @@
   "section2_throttleControl_text": {
     "en": "Sharp acceleration (\"jump start\") before the leader goes is penalized.",
     "ua": "Різкий розгін (\"jump start\") до старту лідера карається штрафом."
-  },
-  "section2_simpleRule_title": {
-    "en": "Simple Rule to Remember:",
-    "ua": "Просте правило:"
   },
   "section2_simpleRule_before": {
     "en": "Before S/F: <strong>OVERTAKE RIGHT SIDE ONLY, NEVER LEFT!</strong>",
